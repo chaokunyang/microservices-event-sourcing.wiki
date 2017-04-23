@@ -1,1 +1,1 @@
-Microservices-event-sourcing是一个使用Spring Boot、Spring Cloud、Spring Reactor、OAuth2、CQRS、Event Sourcing构建的基于事件源实现的最终一致性的微服务架构的在线购物网站。
+Microservices Event Sourcing 是一个微服务架构的在线购物平台，使用Spring Boot、Spring Cloud、Spring Reactor、OAuth2、CQRS 构建，实现了基于Event Sourcing的最终一致性
